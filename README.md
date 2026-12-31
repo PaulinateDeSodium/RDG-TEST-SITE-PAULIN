@@ -1,6 +1,8 @@
 # RDG-TEST-SITE-PAULIN
 
 [Voir l’aperçu public](https://paulinatedesodium.github.io/RDG-TEST-SITE-PAULIN/)
+[Phase en cours et journal des validations](docs/feuille-de-route.md)
+
 
 Ce dépôt indépendant contient la maquette RDG. Seule la page d’attente est en place.
 Le site officiel, ses données et son hébergement restent hors du périmètre.
