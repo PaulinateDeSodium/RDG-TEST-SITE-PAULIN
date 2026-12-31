@@ -25,6 +25,13 @@ Ces règles couvrent tout le dépôt. Chaque agent doit les lire avant de commen
   les preuves et limites au demandeur. Appliquer la procédure de validation finale
   du guide et suspendre la validation pour tout point applicable non vérifié.
 
+## Sécurité proportionnée
+
+- Appliquer le [guide de sécurité](docs/securite.md) à chaque changement. Exécuter
+  `python3 tests/test_security.py` avant envoi et vérifier les résultats GitHub Actions.
+- Adapter les contrôles avec les fonctionnalités. Justifier et tester chaque ouverture
+  de permission. Ne jamais activer une opération réelle sur la seule foi du navigateur.
+
 ## Organiser le code
 
 - Choisir des noms explicites et une responsabilité claire par fichier.
