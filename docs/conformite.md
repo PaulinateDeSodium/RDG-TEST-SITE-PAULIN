@@ -110,9 +110,9 @@ Faire valider les arbitrages juridiques incertains avant activation.
    réels. Communiquer dans la conversation la date, la version, les liens vers
    les changements et les résultats reproductibles, les limites et les actions attendues.
    Conserver uniquement les références anonymisées aux preuves privées.
-3. En complément, la veille quotidienne en lecture seule signale les nouveaux écarts,
-   corrections, changements réglementaires pertinents et contrôles impossibles.
-   Une absence d’alerte ne prouve rien à elle seule.
+3. Effectuer les audits pendant le développement et avant chaque livraison. Reprendre
+   les points ouverts et vérifier les évolutions réglementaires depuis le dernier contrôle.
+   Aucune veille planifiée entre les interventions sans nouvelle demande explicite.
 4. Avant validation finale, refaire une revue complète sur la version exacte visée,
    avec ses prestataires et procédures réelles. Pour chaque obligation, consigner
    la source, son applicabilité motivée, le test, la preuve et le résultat.
