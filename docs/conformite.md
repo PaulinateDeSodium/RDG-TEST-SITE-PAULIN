@@ -77,3 +77,46 @@ Faire valider les arbitrages juridiques incertains avant activation.
 - [CNIL, droits des personnes](https://www.cnil.fr/fr/respecter-les-droits-des-personnes)
 - [CNIL, règles sur les traceurs](https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/que-dit-la-loi)
 - [GitHub Pages, journalisation des IP](https://docs.github.com/fr/pages/getting-started-with-github-pages/what-is-github-pages)
+
+## Décision de validation finale
+
+1. Avant chaque modification, identifier les obligations touchées et vérifier les
+   sources officielles en vigueur pour les pays, publics et activités concernés.
+   Demander dès ce stade les faits inconnus à l’éditeur. Préparer les textes et
+   protections nécessaires. Travailler localement si une publication aggraverait un écart.
+2. Avant et après chaque livraison, vérifier les parcours concernés et les flux
+   réels. Communiquer dans la conversation la date, la version, les liens vers
+   les changements et les résultats reproductibles, les limites et les actions attendues.
+   Conserver uniquement les références anonymisées aux preuves privées.
+3. En complément, la veille quotidienne en lecture seule signale les nouveaux écarts,
+   corrections, changements réglementaires pertinents et contrôles impossibles.
+   Une absence d’alerte ne prouve rien à elle seule.
+4. Avant validation finale, refaire une revue complète sur la version exacte visée,
+   avec ses prestataires et procédures réelles. Pour chaque obligation, consigner
+   la source, son applicabilité motivée, le test, la preuve et le résultat.
+   Distinguer « vérifié », « non applicable justifié », « à corriger » et « inconnu ».
+   Tout écart ou doute non résolu bloque la validation. Obtenir les confirmations
+   opérationnelles de l’éditeur et, si nécessaire, un avis juridique qualifié.
+   Refaire les contrôles après correction. Réouvrir la décision si le périmètre change.
+
+## Contrôle du 31 décembre 2026 à 16 h 43 UTC
+
+**Validation finale bloquée.** Référence Git 4a7cd41, page d’attente uniquement.
+La réponse HTTPS publique avait le statut 200 et le même contenu que le fichier Git.
+Empreinte SHA-256 du HTML reçu et du fichier de référence :
+
+`3c3c2501644fba3fcb337c38e555ba9ee31a04f23ad1e5a1b62a75090e390511`
+
+Pour reproduire le contrôle depuis le dépôt avec Bash, Git, curl et OpenSSL, comparer
+les empreintes et vérifier les en-têtes sans diffuser leurs valeurs confidentielles.
+
+```bash
+set -o pipefail
+git show 4a7cd41:index.html | openssl dgst -sha256
+curl -fsS -D /dev/stderr https://paulinatedesodium.github.io/RDG-TEST-SITE-PAULIN/ | openssl dgst -sha256
+```
+
+Aucun formulaire, script ou lien de contact dans le HTML. Aucun en-tête Set-Cookie
+observé sur cette réponse. Ce test ne couvre ni les journaux internes ni les contrats.
+Les points ouverts au début du guide restent à résoudre. L’identité de l’éditeur,
+son pays et le canal de contact ont été demandés. Aucune collecte supplémentaire activée.

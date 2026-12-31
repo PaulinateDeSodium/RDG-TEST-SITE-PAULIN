@@ -20,6 +20,10 @@ Ces règles couvrent tout le dépôt. Chaque agent doit les lire avant de commen
 - Documenter les contrôles, décisions et écarts sans données personnelles dans Git.
   Garder désactivée toute fonction dont les obligations restent à résoudre. Signaler
   les lacunes existantes à l’éditeur et ne jamais inventer de mentions légales.
+- Demander à l’éditeur les faits manquants dès qu’ils deviennent nécessaires. Rédiger
+  les documents et réaliser les corrections possibles. À chaque livraison, transmettre
+  les preuves et limites au demandeur. Appliquer la procédure de validation finale
+  du guide et suspendre la validation pour tout point applicable non vérifié.
 
 ## Organiser le code
 
