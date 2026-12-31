@@ -13,17 +13,19 @@ Lancer `python3 tests/test_security.py` depuis la racine (Python 3 et Git).
 La vérification repère une politique absente ou modifiée, certaines balises actives
 et des noms de fichiers sensibles suivis. Elle ne détecte pas tous les secrets.
 GitHub Actions la rejoue sur les envois et propositions avec accès en lecture.
-Relire les changements avant fusion. Une exécution en échec ne bloque pas à elle
-seule la publication GitHub Pages.
+La règle [Protection main RDG](https://github.com/PaulinateDeSodium/RDG-TEST-SITE-PAULIN/settings/rules/30987297)
+interdit la suppression et les envois forcés sur la branche par défaut `main`.
+
+Pour publier, créer une branche de travail puis ouvrir une pull request vers `main`.
+Relire les changements et mettre la branche à jour si nécessaire. Attendre la réussite
+du contrôle GitHub Actions `preview` avant la fusion. Aucune approbation externe
+n’est requise. Après fusion, vérifier séparément le déploiement GitHub Pages.
 
 ## Accès et reprise
 
 - Utiliser des comptes individuels avec double authentification, codes de secours
   conservés hors ligne et droits minimaux. Réviser régulièrement les accès et
   révoquer ceux qui ne servent plus. Ne jamais partager un compte administrateur.
-- Recommander sur main une règle interdisant suppression et envoi forcé et imposant
-  le contrôle preview avant fusion par demande de changement. Ne pas imposer un
-  second approbateur quand une seule personne assure la maintenance.
 - Si une clé fuit, la révoquer et la renouveler immédiatement. En cas de modification
   inattendue, sécuriser les accès et suspendre les déploiements concernés, conserver
   les preuves en privé, restaurer une version saine revue, puis vérifier le site servi.
