@@ -1,0 +1,10 @@
+# Fichiers locaux
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+
+# Configuration confidentielle
+.env
+.env.*
+!.env.example

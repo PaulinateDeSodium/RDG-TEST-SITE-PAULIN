@@ -1,2 +1,36 @@
 # RDG-TEST-SITE-PAULIN
 
+[Voir l’aperçu public](https://paulinatedesodium.github.io/RDG-TEST-SITE-PAULIN/)
+
+Ce dépôt indépendant contient la maquette RDG. Seule la page d’attente est en place.
+Le site officiel, ses données et son hébergement restent hors du périmètre.
+
+## Reprendre le projet
+
+Ouvrir `index.html` dans un navigateur suffit pour la page actuelle.
+Pour tester les chemins comme sur GitHub Pages, lancer ces commandes avec Git et Python 3
+depuis le dossier qui accueillera le projet.
+
+```sh
+git clone https://github.com/PaulinateDeSodium/RDG-TEST-SITE-PAULIN.git
+cd RDG-TEST-SITE-PAULIN
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Ouvrir [la copie locale](http://127.0.0.1:8000/) puis arrêter le serveur avec Ctrl+C.
+La page est statique, sans compilation, dépendance externe ni clé d’accès.
+Son HTML et ses styles tiennent actuellement dans `index.html`.
+
+## Contribuer et publier
+
+Lire les [règles communes aux développeurs et aux agents](AGENTS.md) avant toute modification.
+Les réglages de formatage figurent dans `.editorconfig`. Git normalise le texte via
+`.gitattributes` et ignore les fichiers locaux courants via `.gitignore`.
+
+GitHub Pages publie automatiquement la racine de `main` à l’adresse d’aperçu.
+Utiliser des chemins relatifs pour que les ressources fonctionnent sous
+`/RDG-TEST-SITE-PAULIN/`. Tout fichier suivi est public, même sans lien depuis la page.
+
+Après publication, vérifier le déploiement dans l’onglet Actions, puis ouvrir l’aperçu.
+Pour annuler une modification publiée, identifier le commit avec `git log --oneline`,
+créer un correctif avec `git revert <identifiant>`, le tester puis le publier.

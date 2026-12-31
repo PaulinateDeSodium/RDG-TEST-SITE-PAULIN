@@ -1,0 +1,41 @@
+# Règles de travail RDG
+
+Ces règles couvrent tout le dépôt. Chaque agent doit les lire avant de commencer.
+
+## Isoler le projet
+
+- Travailler uniquement dans `PaulinateDeSodium/RDG-TEST-SITE-PAULIN`.
+  Vérifier la racine avec `git rev-parse --show-toplevel`, les destinations avec
+  `git remote -v` et les modifications locales avec `git status -sb`.
+  En cas de destination différente, arrêter l’envoi.
+- Ne jamais modifier le dépôt officiel, son déploiement, son domaine ou ses données.
+  Utiliser des données fictives et des ressources autorisées à la publication.
+- Si plusieurs agents interviennent, attribuer à chacun des fichiers distincts.
+  Une seule personne ou un seul agent relit, intègre, teste et publie le résultat.
+
+## Organiser le code
+
+- Choisir des noms explicites et une responsabilité claire par fichier.
+  Créer les dossiers au premier besoin. Ranger les styles partagés dans `assets/css/`,
+  les scripts dans `assets/js/` et les images optimisées dans `assets/images/`.
+- Privilégier le HTML sémantique et les fonctions natives du navigateur.
+  Justifier toute dépendance ajoutée et documenter son installation.
+- Retirer les essais abandonnés, doublons, traces de débogage et fichiers inutilisés
+  liés à la modification. Conserver les anciennes versions dans Git.
+- Mettre à jour le README si la structure, les commandes, les tests ou la publication
+  changent. Consigner les décisions techniques importantes et leur raison.
+
+## Vérifier et livrer
+
+1. Préserver les travaux en cours des autres contributeurs. Isoler les changements
+   importants sur une branche courte et les relire avant intégration à `main`.
+2. Pour toute évolution visuelle, vérifier sur mobile et ordinateur les débordements,
+   la lisibilité, la navigation au clavier, les liens, les ressources et la console.
+   Pour une correction fonctionnelle, reproduire le défaut puis vérifier le correctif.
+   Exécuter les tests disponibles et signaler les contrôles impossibles.
+3. Ajouter explicitement les fichiers voulus. Relire `git diff --cached` et lancer
+   `git diff --cached --check`. Exclure les secrets, données privées et fichiers temporaires.
+4. Enregistrer chaque changement cohérent dans un commit explicite en français.
+   Vérifier la destination avant publication. Ne jamais forcer un envoi sur `main`.
+5. Vérifier la synchronisation avec GitHub et le résultat publié à l’adresse unique
+   du README. Indiquer ce qui a changé, les vérifications faites et les limites restantes.
