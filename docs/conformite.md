@@ -1,0 +1,79 @@
+# Conformité du site RDG
+
+Hypothèse à confirmer avec l’éditeur français présumé et selon les publics visés.
+Appliquer le RGPD, la loi Informatique et Libertés, la LCEN et les textes sectoriels
+pertinents. Cette liste évolutive sert à préparer et contrôler les livraisons.
+Elle ne vaut ni attestation juridique ni notice destinée aux visiteurs.
+
+## État de l’aperçu public
+
+Contrôle de la version eefaa01 effectué le 31 décembre 2026. La page d’attente
+ne contient ni formulaire, ni script, ni ressource tierce. Aucun en-tête Set-Cookie
+observé lors de la requête HTTPS. GitHub Pages journalise les IP pour la sécurité.
+La directive noindex laisse le site accessible à tous.
+
+**À résoudre dès maintenant** — confirmer le pays, le statut de l’éditeur,
+l’activité, l’identité du responsable de traitement et le contact effectivement suivi.
+Qualifier le rôle de GitHub, les conditions d’hébergement et les éventuels transferts.
+Les mentions légales, l’information sur les données et le canal d’exercice des droits
+restent à publier et tester. Suspendre toute collecte supplémentaire dans l’intervalle.
+
+## Avant toute évolution
+
+- Identifier les obligations selon le statut et les pays ciblés. Vérifier les mentions
+  de l’éditeur, du directeur de publication et de l’hébergeur, les coordonnées,
+  l’immatriculation et la TVA selon le cas. Rendre les informations accessibles depuis
+  chaque page. Vérifier les licences des médias et le droit à l’image.
+- Pour chaque usage, documenter la finalité, la base légale, les données strictement
+  nécessaires, les destinataires, la conservation et la purge, y compris des sauvegardes.
+  Vérifier les contrats, les transferts hors EEE et leurs garanties. Examiner les
+  obligations de registre, de délégué et d’analyse d’impact avant le traitement.
+- Informer en langage clair au point de collecte, avec accès à la notice complète.
+  Distinguer les champs obligatoires, expliquer les conséquences d’un refus et
+  préciser les droits, le retrait du consentement et la réclamation auprès de la CNIL.
+  Compléter selon les articles 13 et 14 du RGPD, notamment pour les sources indirectes.
+- Inventorier cookies, stockage local, intégrations, statistiques et requêtes externes.
+  Documenter chaque exemption. Bloquer les traceurs soumis au consentement avant
+  accord. Permettre un choix par finalité, un refus aussi facile que l’accord et
+  un retrait à tout moment. Tester avant choix, après refus, accord et retrait.
+  Conserver une preuve proportionnée. Éviter les bandeaux sans objet.
+- Vérifier les règles spécifiques avant d’ajouter vente, réservation, abonnement,
+  prospection, comptes, contenus utilisateurs ou services aux mineurs. Selon le cas,
+  traiter prix, CGV, médiation, rétractation, résiliation, désinscription et modération.
+  Évaluer les obligations d’accessibilité et de déclaration selon l’entité et le service.
+  Tester notamment clavier, contraste, alternatives textuelles et erreurs de saisie.
+- Vérifier HTTPS, habilitations minimales, sécurité côté serveur et restauration.
+  En cas de violation, contenir et documenter, évaluer les risques, notifier si requis
+  l’autorité compétente si possible sous 72 h après prise de connaissance et informer
+  les personnes sans délai injustifié en cas de risque élevé, sous réserve des exceptions.
+
+## Traiter une demande de droits
+
+1. Désigner un responsable et tester un contact privé réellement surveillé.
+   Ne jamais orienter une demande vers un ticket GitHub public. Horodater la réception
+   dans un suivi confidentiel. Ne demander un justificatif proportionné qu’en cas
+   de doute raisonnable sur l’identité.
+2. Examiner selon le cas accès et copie, rectification, effacement, limitation,
+   opposition, portabilité, retrait du consentement et décisions automatisées.
+   Vérifier les exceptions, notamment les obligations légales de conservation.
+3. Exécuter les actions dans les systèmes concernés, mobiliser les prestataires et
+   informer les destinataires lorsque requis. Vérifier le résultat et répondre
+   par un canal sécurisé. Tester le parcours complet avec des données fictives.
+4. Répondre sans retard injustifié et au plus tard dans un mois. Si la complexité ou
+   le nombre de demandes le justifie, prolongation de deux mois maximum en informant
+   la personne et en motivant ce délai dans le premier mois. En cas de refus, expliquer
+   les motifs et les recours auprès de la CNIL et des tribunaux dans le mois.
+
+## Traçabilité et références
+
+À chaque livraison, consigner version, date, fonctions touchées, sources à jour,
+tests réalisés, écarts et décisions dans le suivi de changement. Garder les preuves
+sensibles hors du dépôt. Réexaminer en cas de changement de loi ou de prestataire.
+Faire valider les arbitrages juridiques incertains avant activation.
+
+- [RGPD, notamment articles 5 à 7, 12 à 22, 25, 28 à 39 et 44 à 49](https://eur-lex.europa.eu/eli/reg/2016/679/oj/fra)
+- [Service Public Entreprendre, mentions obligatoires](https://entreprendre.service-public.gouv.fr/vosdroits/F37351)
+- [CNIL, transparence](https://www.cnil.fr/fr/conformite-rgpd-information-des-personnes-et-transparence)
+- [CNIL, droits des personnes](https://www.cnil.fr/fr/respecter-les-droits-des-personnes)
+- [CNIL, règles sur les traceurs](https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/que-dit-la-loi)
+- [GitHub Pages, journalisation des IP](https://docs.github.com/fr/pages/getting-started-with-github-pages/what-is-github-pages)

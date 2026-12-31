@@ -23,6 +23,8 @@ Son HTML et ses styles tiennent actuellement dans `index.html`.
 
 ## Contribuer et publier
 
+Consulter le [guide de conformité et les points ouverts](docs/conformite.md) avant toute publication.
+
 Lire les [règles communes aux développeurs et aux agents](AGENTS.md) avant toute modification.
 Les réglages de formatage figurent dans `.editorconfig`. Git normalise le texte via
 `.gitattributes` et ignore les fichiers locaux courants via `.gitignore`.

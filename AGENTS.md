@@ -13,6 +13,14 @@ Ces règles couvrent tout le dépôt. Chaque agent doit les lire avant de commen
 - Si plusieurs agents interviennent, attribuer à chacun des fichiers distincts.
   Une seule personne ou un seul agent relit, intègre, teste et publie le résultat.
 
+## Respecter les obligations légales
+
+- Appliquer le [guide de conformité](docs/conformite.md) dès la conception, y compris
+  pour l’aperçu public. Vérifier les textes en vigueur et les flux réels à chaque évolution.
+- Documenter les contrôles, décisions et écarts sans données personnelles dans Git.
+  Garder désactivée toute fonction dont les obligations restent à résoudre. Signaler
+  les lacunes existantes à l’éditeur et ne jamais inventer de mentions légales.
+
 ## Organiser le code
 
 - Choisir des noms explicites et une responsabilité claire par fichier.
