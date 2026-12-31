@@ -1,6 +1,9 @@
 # Règles de travail RDG
 
 Ces règles couvrent tout le dépôt. Chaque agent doit les lire avant de commencer.
+Lire la [feuille de route](docs/feuille-de-route.md) à chaque reprise. Revenir à la
+phase active après tout détour. Tenir à jour le point de reprise et les validations.
+
 
 Lire et appliquer la [charte des 13 règles](docs/charte.md) avant toute tâche.
 Transmettre cette consigne à chaque agent délégué. Avant fusion, vérifier les
