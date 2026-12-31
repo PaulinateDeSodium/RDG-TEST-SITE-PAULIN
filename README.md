@@ -25,6 +25,9 @@ Voir le [guide de sécurité](docs/securite.md) pour le périmètre et les limit
 
 ## Contribuer et publier
 
+La [charte de développement](docs/charte.md) rassemble les 13 règles du projet.
+Utiliser le [modèle de pull request](.github/pull_request_template.md) avant fusion.
+
 Consulter le [guide de conformité et les points ouverts](docs/conformite.md) avant toute publication.
 
 Lire les [règles communes aux développeurs et aux agents](AGENTS.md) avant toute modification.
