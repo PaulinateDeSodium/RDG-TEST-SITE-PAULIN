@@ -15,6 +15,10 @@ Ces règles couvrent tout le dépôt. Chaque agent doit les lire avant de commen
 
 ## Respecter les obligations légales
 
+- Auditer pendant le développement et avant chaque livraison. Consigner dans chaque
+  pull request les impacts, vérifications et points ouverts, même si le changement
+  est sans incidence sur le site. Ne pas réactiver de veille planifiée sans demande explicite.
+
 - Appliquer le [guide de conformité](docs/conformite.md) dès la conception, y compris
   pour l’aperçu public. Vérifier les textes en vigueur et les flux réels à chaque évolution.
 - Documenter les contrôles, décisions et écarts sans données personnelles dans Git.
