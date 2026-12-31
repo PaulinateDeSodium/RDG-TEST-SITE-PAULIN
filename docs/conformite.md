@@ -1,6 +1,6 @@
 # Conformité du site RDG
 
-Hypothèse à confirmer avec l’éditeur français présumé et selon les publics visés.
+Cadre de départ français et européen, à compléter selon les publics visés.
 Appliquer le RGPD, la loi Informatique et Libertés, la LCEN et les textes sectoriels
 pertinents. Cette liste évolutive sert à préparer et contrôler les livraisons.
 Elle ne vaut ni attestation juridique ni notice destinée aux visiteurs.
@@ -12,11 +12,33 @@ ne contient ni formulaire, ni script, ni ressource tierce. Aucun en-tête Set-Co
 observé lors de la requête HTTPS. GitHub Pages journalise les IP pour la sécurité.
 La directive noindex laisse le site accessible à tous.
 
-**À résoudre dès maintenant** — confirmer le pays, le statut de l’éditeur,
-l’activité, l’identité du responsable de traitement et le contact effectivement suivi.
+**À résoudre dès maintenant** — préciser qui édite le site et dirige la publication,
+les activités proposées et les décisions prises ensemble sur les données.
+Un contact commun a été communiqué. Confirmer le suivi et tester le circuit des demandes.
 Qualifier le rôle de GitHub, les conditions d’hébergement et les éventuels transferts.
 Les mentions légales, l’information sur les données et le canal d’exercice des droits
 restent à publier et tester. Suspendre toute collecte supplémentaire dans l’intervalle.
+
+## Les Ruches du Guiers — deux entreprises individuelles
+
+Au 31 décembre 2026, les exploitants déclarent gérer ensemble les clients, partager
+l’accès aux dossiers et facturer séparément leurs propres prestations, sans structure
+commune. L’[API Recherche d’entreprises](https://recherche-entreprises.api.gouv.fr/)
+renvoie pour chaque SIRET un siège actif, une entreprise individuelle (1000) et une
+diffusion partielle (P). Les noms sont masqués. Vérifier les correspondances en privé
+avant publication. Ne conserver aucun justificatif dans ce dépôt public.
+
+- Identifier le prestataire et le cocontractant avant tout engagement. Si les deux
+  interviennent, expliquer la répartition des prestations, des prix et des factures.
+- Pour chaque traitement, déterminer qui en décide les objectifs et moyens essentiels.
+  Si les décisions sont communes, formaliser la répartition prévue à l’article 26
+  du RGPD et rendre ses grandes lignes accessibles. Le contact commun ne limite
+  pas le droit de saisir chacun des responsables conjoints.
+- Prévoir des comptes nominatifs et limiter les accès au besoin réel. Distinguer
+  la gestion commune de la comptabilité propre à chaque entreprise. Tester une
+  demande fictive reçue par l’une puis par l’autre, avec transmission sécurisée,
+  suivi du délai initial et réponse coordonnée. Justifier toute conservation imposée.
+- Bloquer la validation finale jusqu’à vérification des rôles et du parcours de contact.
 
 ## Avant toute évolution
 
