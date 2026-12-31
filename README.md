@@ -7,7 +7,7 @@ Le site officiel, ses données et son hébergement restent hors du périmètre.
 
 ## Reprendre le projet
 
-Ouvrir `index.html` dans un navigateur suffit pour la page actuelle.
+Utiliser le serveur local pour que la politique de sécurité autorise les styles.
 Pour tester les chemins comme sur GitHub Pages, lancer ces commandes avec Git et Python 3
 depuis le dossier qui accueillera le projet.
 
@@ -19,7 +19,9 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 Ouvrir [la copie locale](http://127.0.0.1:8000/) puis arrêter le serveur avec Ctrl+C.
 La page est statique, sans compilation, dépendance externe ni clé d’accès.
-Son HTML et ses styles tiennent actuellement dans `index.html`.
+Le HTML de `index.html` charge les styles de `assets/css/preview.css`.
+Exécuter `python3 tests/test_security.py` depuis la racine avant chaque envoi.
+Voir le [guide de sécurité](docs/securite.md) pour le périmètre et les limites.
 
 ## Contribuer et publier
 
