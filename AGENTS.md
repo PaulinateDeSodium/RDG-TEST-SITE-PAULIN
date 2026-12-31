@@ -2,6 +2,11 @@
 
 Ces règles couvrent tout le dépôt. Chaque agent doit les lire avant de commencer.
 
+Lire et appliquer la [charte des 13 règles](docs/charte.md) avant toute tâche.
+Transmettre cette consigne à chaque agent délégué. Avant fusion, vérifier les
+contributions ensemble et renseigner le modèle de pull request, y compris pour
+les demandes créées en ligne de commande. Signaler les limites et accords manquants.
+
 ## Isoler le projet
 
 - Travailler uniquement dans `PaulinateDeSodium/RDG-TEST-SITE-PAULIN`.
