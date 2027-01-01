@@ -6,11 +6,13 @@ La [charte](charte.md) s’applique à chaque phase.
 
 ## Point de reprise
 
-**03 en cours — cahier des charges.** Les phases 00 à 02 sont validées.
-Partir des [objectifs et publics](objectifs.md). Préciser le parcours de demande,
-les coordonnées nécessaires, la remise locale et le traitement des réservations
-sans réponse. Décrire les rôles, la gestion du catalogue, les priorités, les
-exclusions et les scénarios de recette avant de soumettre la phase à validation.
+**04 en cours — application et Supabase.** Les phases 00 à 03 sont validées.
+Comparer en lecture seule le [cahier des charges](cahier-des-charges.md) aux
+sources autorisées de l’application et aux métadonnées des environnements de test.
+Cartographier les accès, données de référence, échanges, conflits et écarts.
+Distinguer ce qui est observé de ce qui reste à tester. Aucun accès à la production.
+Ne publier ni données privées ni détails internes des environnements.
+Soumettre cette étude avant la phase 05.
 
 Le catalogue détaillé sera fourni plus tard.
 Les [points juridiques ouverts](conformite.md) bloquent toujours la validation
@@ -94,3 +96,6 @@ et les formats, puis les ajouter, les modifier ou les retirer facilement sans co
 - 02 — [Objectifs et publics](objectifs.md) validés dans la conversation.
   Le client envoie une demande sans engagement de paiement. Le stock est
   réservé dès son enregistrement, avant intervention des exploitants.
+- 03 — [Cahier des charges fonctionnel](cahier-des-charges.md) validé explicitement
+  dans la conversation, volets 3.1 à 3.6. L’alerte de retour en stock reste
+  conditionnelle. La répartition entre application et administration reste à étudier.
