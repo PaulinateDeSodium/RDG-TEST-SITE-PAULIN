@@ -6,12 +6,12 @@ La [charte](charte.md) s’applique à chaque phase.
 
 ## Point de reprise
 
-**06 en cours — arborescence.** Les phases 00 à 05 sont validées.
-Soumettre le [plan du site et les parcours](arborescence.md) pour validation
-avant la phase 07. Vérifier la commande sur mobile, la distinction entre
-boutiques et remise locale, et la gestion autonome par les deux exploitants.
-Respecter le [cahier des charges](cahier-des-charges.md), les
-[échanges](echanges.md) et le [budget](architecture.md).
+**07 en cours — identité visuelle et direction artistique.** Les phases 00 à 06
+sont validées. Examiner le logo, les étiquettes, les illustrations et les droits
+d’utilisation. Proposer couleurs, typographies, traitement des images et mouvement
+en tenant compte du [plan du site](arborescence.md) et du [budget](architecture.md).
+Prévoir le panier flottant dès les premières maquettes. Soumettre la direction
+artistique avant la phase 08.
 
 Le catalogue détaillé sera fourni plus tard.
 Les [points juridiques ouverts](conformite.md) bloquent toujours la validation
@@ -105,3 +105,6 @@ et les formats, puis les ajouter, les modifier ou les retirer facilement sans co
 - 05 — [Architecture et budget](architecture.md) validés dans la conversation.
   Objectif de 0 € supplémentaire. Vérifier les quotas, la restauration et
   les coûts réels avant lancement. Aucune dépense autorisée par cet accord.
+- 06 — [Arborescence et parcours](arborescence.md) validés dans la conversation.
+  Coffrets dans « Nos produits », récit familial immersif, rubrique pédagogique
+  « Autour du miel » et panier flottant dès le premier ajout sur tout le site public.

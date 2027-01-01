@@ -1,6 +1,6 @@
-# Phase 06 — proposition de plan du site
+# Phase 06 — plan du site validé
 
-À valider avant la direction graphique. Les parcours décrivent le futur site.
+Les parcours décrivent le futur site.
 Les intitulés et les chemins restent modifiables.
 
 ## Navigation publique
@@ -24,6 +24,22 @@ Afficher les actualités uniquement si elles sont publiées et masquer les
 de commande, aux mentions légales, à la confidentialité, à l’exercice des
 droits et aux conditions applicables. Rappeler les informations pertinentes
 au moment de la collecte et avant tout engagement.
+
+## Panier flottant
+
+Dès le premier ajout, un petit bouton flottant reste visible sur toutes les
+pages publiques, même pendant le défilement, sur mobile et ordinateur. En une
+action, ouvrir le panier depuis la page en cours, modifier son contenu et
+accéder à l’envoi de la demande sans retourner au catalogue. Fermer le panier
+ramène au même endroit dans la page. L’ouverture seule ne réserve rien.
+
+**Recette.** Ajouter un pot, consulter « Autour du miel », recharger la page
+et vérifier le contenu et le compteur. Tester au clavier, au lecteur d’écran
+et au zoom sans masquer de commandes ni de texte. Après retrait du dernier
+article ou enregistrement confirmé, masquer le bouton flottant. En cas
+d’erreur, préserver le panier et permettre une nouvelle tentative sans doublon.
+Respecter les contrôles de stock et de fermeture du
+[cahier des charges](cahier-des-charges.md).
 
 ## Trois façons de découvrir les produits
 
