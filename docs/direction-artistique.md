@@ -9,6 +9,10 @@ Soumettre tout changement graphique majeur à un nouvel accord explicite.
 - Écrire en couleur encre `#231F20` sur fond papier `#FFFDF8` ou sur les aplats
   jaune `#FAB117`, vert `#A2C85F` et mauve `#A492BD`. Sur ces trois teintes,
   le contraste de l’encre atteint respectivement 8,82, 8,51 et 5,76 pour 1.
+- Dans l’interface de la boutique, garder le jaune comme seul accent dominant.
+  Il indique l’action principale ou le format que l’on s’apprête à choisir.
+  Les commandes secondaires restent en couleur encre. Conserver les couleurs
+  propres aux illustrations, aux étiquettes et au logo.
 - Utiliser Karla pour les titres, le texte et les commandes. Conserver la mention
   de copyright et la licence SIL OFL 1.1 avec la police hébergée localement.
   Garder Lokeya dans les visuels existants en attendant de vérifier sa licence web.
@@ -19,7 +23,8 @@ Soumettre tout changement graphique majeur à un nouvel accord explicite.
 
 - Partir des illustrations fournies. Écarter les images génériques produites par IA,
   y compris les paysages. Garder le trait à l’encre et les hachures pour les gestes
-  de la miellerie. Faire vérifier les gestes représentés par les apiculteurs.
+  de la miellerie. Appliquer le même dessin à la cire, à la lame et au bois
+  de l’ouverture. Faire vérifier les gestes représentés par les apiculteurs.
 - Tous les pots ont été validés à taille réelle avec leur étiquette. Sur fond
   clair, utiliser en entier le fichier fourni pour chaque variété et chaque
   format. Respecter les écarts de taille entre formats. Animer le pot et son
@@ -66,9 +71,11 @@ Soumettre tout changement graphique majeur à un nouvel accord explicite.
    puis jusqu’au fond. Chaque étape reste consultable en image fixe avec son texte.
 
 L’abeille reprise des étiquettes s’envole depuis les fleurs du décor et
-revient s’y poser. Les ailes battent et le pointillé suit le vol avant de
-s’effacer. Garder les titres, les pots et les commandes dégagés. Éviter
-les boucles permanentes et laisser l’abeille au repos en mouvement réduit.
+revient s’y poser. La tige se redresse au départ et fléchit au retour.
+La trajectoire ralentit à l’approche du pot et de la fleur. Les ailes battent
+et le pointillé suit le vol avant de s’effacer. Garder les titres, les pots
+et les commandes dégagés. Éviter les boucles permanentes et laisser
+l’abeille au repos en mouvement réduit.
 
 Les entrées de titres, les changements de format, la navigation et les volets
 du panier partagent un rythme discret. Laisser un nouveau geste interrompre
@@ -77,6 +84,11 @@ Conserver les mêmes informations et commandes en mode sans mouvement.
 
 ## Recette sur mobile et ordinateur
 
+- Comparer les temps entre images au défilement dans chaque sens. Rejouer
+  la coupe, le remplissage et le recul avec les images en cours de chargement.
+  Au passage à l’étagère, contrôler la continuité de la position, de la taille
+  et de la netteté des pots. Distinguer une capture à cadence imposée, les
+  mesures du navigateur de test et les essais sur appareils physiques.
 - Pour chaque variété et chaque format, comparer le visuel affiché au fichier
   validé. Vérifier le cadrage complet, le texte, les couleurs et les motifs de
   l’étiquette. Contrôler la concordance avec le nom, la variante et le poids.
