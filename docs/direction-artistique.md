@@ -37,17 +37,28 @@ Soumettre tout changement graphique majeur à un nouvel accord explicite.
 
 ## Mouvements à comparer en phase 08
 
-1. **Accueil.** L’opercule se soulève, le miel remplit le pot, la vue s’élargit
-   sur l’étagère. Pouvoir passer l’introduction et accéder immédiatement aux
-   produits et aux coffrets, même si la vidéo manque.
-2. **Ajout.** Un seul rebond bref du pot par ajout réussi. L’étiquette reste nette,
-   les éléments voisins restent en place et le compteur du panier s’actualise.
+1. **Accueil à l’étude.** Dès l’arrivée, le défilement pilote la scène en
+   plein écran. La lame désopercule les alvéoles. Un filet de miel remplit
+   le pot de fleurs d’été de 500 g. La vue s’élargit et ce même pot se pose
+   sur la première étagère. Le geste est réversible. Prévoir un bouton pour
+   passer la scène et un accès direct si les animations sont réduites ou si
+   une illustration indispensable manque.
+2. **Étagères et ajout.** Présenter une variété par étagère, dans l’ordre
+   40 g, 250 g, 500 g et 1 kg. Le petit pot garde son étiquette avec le logo
+   seul. Indiquer son poids sous le dessin. Toucher le pot ou le signe plus
+   ajoute ce format. Seul le pot choisi rebondit une fois, les autres
+   restent en place. Actualiser la quantité et le panier.
 3. **Naissance du logo.** Pendant l’envoi simulé de la demande de commande,
    l’alvéole devient le logo d’origine. Annoncer l’attente au lecteur d’écran,
    empêcher le double envoi et garder le logo fixe jusqu’à la réponse, sans délai ajouté.
 4. **Autour du miel.** Montrer la désoperculation, l’extraction, la filtration
    et la mise en pot. Dans la cuve fixe, suivre le miel du cadre à la paroi
    puis jusqu’au fond. Chaque étape reste consultable en image fixe avec son texte.
+
+L’abeille reprise des étiquettes s’envole depuis les fleurs du décor et
+revient s’y poser. Les ailes battent et le pointillé suit le vol avant de
+s’effacer. Garder les titres, les pots et les commandes dégagés. Éviter
+les boucles permanentes et laisser l’abeille au repos en mouvement réduit.
 
 ## Recette sur mobile et ordinateur
 
@@ -60,7 +71,7 @@ Soumettre tout changement graphique majeur à un nouvel accord explicite.
   validé au pot affiché en alignant leurs contours à la même échelle. Les bords
   et les motifs de l’étiquette doivent coïncider à chaque instant. Vérifier le
   retour du pot à sa place après le rebond et la même fidélité en mode fixe.
-- Comparer les maquettes en rejouant les mêmes parcours au clavier, au zoom
+- Rejouer les mêmes parcours au clavier, au zoom
   et en connexion lente. Vérifier le focus visible et la lecture sans chevauchement.
   Avec la réduction des animations, vérifier que les retours restent lisibles et fixes.
 - Après le premier ajout, vérifier que le panier flottant reste accessible sur
