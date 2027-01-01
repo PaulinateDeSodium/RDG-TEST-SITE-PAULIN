@@ -12,7 +12,10 @@ sources autorisées de l’application et aux métadonnées des environnements d
 Cartographier les accès, données de référence, échanges, conflits et écarts.
 Distinguer ce qui est observé de ce qui reste à tester. Aucun accès à la production.
 Ne publier ni données privées ni détails internes des environnements.
-Soumettre cette étude avant la phase 05.
+Soumettre [l’étude des échanges](echanges.md) avant la phase 05.
+Les précisions de phase 04 remplacent la condition de carton obligatoire du
+volet 3.3. Regroupement automatique, emballage facultatif et disponibilité
+globale sont consignés dans les volets 3.1 et 3.3.
 
 Le catalogue détaillé sera fourni plus tard.
 Les [points juridiques ouverts](conformite.md) bloquent toujours la validation
