@@ -20,15 +20,27 @@ les demandes créées en ligne de commande. Signaler les limites et accords manq
 
 ## Déléguer et intégrer
 
-- Le pilote confie chaque nouvelle tâche distincte à un nouvel agent dédié.
-  Il lui transmet uniquement le contexte nécessaire et attribue des fichiers
-  distincts aux agents qui travaillent en parallèle.
-- Chaque agent travaille séparément, rend compte au pilote de ses résultats,
-  tests et limites, puis apporte les corrections demandées par le pilote.
-- Le pilote centralise, réorganise, contrôle et teste les contributions. Lui seul
-  les intègre, publie l’aperçu et présente la synthèse au demandeur.
-- Le pilote et les agents respectent en permanence la charte et la feuille de
-  route. Aucun n’accède à la production.
+Le pilote et les agents respectent la charte et la feuille de route à chaque
+étape. Aucun n’accède à la production.
+
+1. Le pilote déduit les missions du résultat attendu de la phase active. Il fixe
+   des critères vérifiables pour chacune et la confie à un nouvel agent dédié
+   avec le seul contexte nécessaire. Les agents en parallèle travaillent sur
+   des fichiers distincts.
+2. Chaque agent remet son travail, ses preuves, ses tests et leurs limites.
+   Le pilote vérifie lui-même le résultat et les preuves au regard des critères.
+   Pour chaque écart, il précise au même agent la correction attendue. L’agent
+   corrige et le pilote reteste. Ils répètent ce cycle jusqu’à conformité sans
+   relance du demandeur.
+3. Le pilote seul réorganise et intègre les contributions, teste l’ensemble
+   et publie l’aperçu. Il présente le résultat, les preuves et les limites au
+   demandeur pour validation ou corrections. Toute correction suit le même
+   cycle. Après accord explicite sur la phase, il poursuit la feuille de route.
+
+Ne solliciter le demandeur que pour une information ou un accord indispensable,
+ou pour un blocage persistant après essai des alternatives autorisées. Préciser
+les essais et poursuivre les tâches indépendantes. Ce cycle ne crée ni ne
+réactive de tâche planifiée.
 
 ## Respecter les obligations légales
 

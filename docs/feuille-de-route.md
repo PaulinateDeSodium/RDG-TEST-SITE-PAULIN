@@ -49,7 +49,9 @@ La [charte](charte.md) s’applique à chaque phase.
 
 1. Relire le point de reprise et les décisions dans la conversation. Décomposer la
    phase en actions, dépendances, essais et accords nécessaires. Choisir les moyens
-   et coordonner les éventuelles contributions sans déléguer le pilotage au demandeur.
+   sans déléguer le pilotage au demandeur. Appliquer les
+   [règles de délégation et de contrôle](../AGENTS.md#déléguer-et-intégrer)
+   à chaque mission, y compris lors des corrections.
 2. Avancer sur tout travail autorisé. Si une question bloque une partie, continuer
    le reste. Pour un détour long, noter la phase de retour et l’action suspendue.
    Reprendre cette action dès la fin du détour. Classer les idées futures par phase.
