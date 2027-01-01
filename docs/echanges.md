@@ -44,6 +44,7 @@ rend dix disponibles, même répétée. Dans le scénario de remise, il reste se
 pots physiques et sept disponibles. Vérifier aussi une vente simultanée dans
 l’application et la restitution des seuls cartons effectivement réservés.
 
-À préciser avant développement, l’éventuel supplément d’emballage et la façon
-de rapprocher les mouvements physiques des inventaires. Ces propositions
-n’autorisent aucune modification de l’application ou de la base.
+Le carton facultatif est gratuit. Le choix modifie uniquement les besoins en
+emballages. Le rapprochement des sorties physiques avec les inventaires reste
+à préciser avant développement. Ces propositions n’autorisent aucune
+modification de l’application ou de la base.
