@@ -21,6 +21,9 @@ Un essai technique réussi ne clôt pas la phase.
 référence et format puis affiche le fichier détaillé après décodage. Contrôle
 sous Chromium en 390 et 1280 px avec les fichiers détaillés bloqués, 36 visuels
 sur 36 présents. Refaire le contrôle sur appareils physiques avant validation.
+Sept largeurs de pots et quatre par illustration (lavis et film) sont préparées
+hors ligne pour limiter les transferts sur petits écrans. Vérifier également
+le retrait de quantités sur mobile.
 Le [mode de construction](../README.md) conserve les médias hors du dépôt.
 
 Présenter dans l’étude privée les alvéoles seules, l’entrée de la lame au

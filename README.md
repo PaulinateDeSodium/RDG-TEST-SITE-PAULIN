@@ -63,10 +63,21 @@ Le dépôt contient le chargeur et ses tests. La page publique reste inchangée.
 Depuis la racine, le générateur privé importe `build` de `tools.prepare_pots`
 (Python 3.9+, ImageMagick 7 avec WebP). Passer à `build` le chemin **hors Git**
 du répertoire `illustrations/legers` servi par la maquette. Chaque sous-dossier
-216, 360, 648 et 864 doit contenir les 36 fichiers `référence-format.webp`
+144, 216, 288, 360, 480, 648 et 864 doit contenir les 36 fichiers `référence-format.webp`
 énumérés dans le module. Conserver les proportions 18:25 et la transparence.
 
-Insérer le code retourné uniquement dans le script privé, après création de
+Avant cet assemblage, appeler `prepare_sizes(originaux, directory)` du même
+module avec le dossier des 36 PNG validés et celui des WebP. Les sources restent
+hors du dépôt. Les tailles dépendent de la largeur affichée et de la densité de
+l’écran. Les pots proches de la fenêtre suivent aussi les rotations.
+
+Pour les autres illustrations, appeler `tools.prepare_illustrations.prepare(d)`
+sur le dossier privé contenant `illustrations/{aquarelle,film}.webp` et
+`naissance-v10/noir.png`. Les variantes sont produites dans `web/`.
+Utiliser `responsive(nom, tailles_css)` pour les attributs des images.
+Le logo animé conserve ses dimensions exactes en WebP sans perte.
+
+Insérer le code retourné par `build` uniquement dans le script privé, après création de
 `document.body` et avant le premier rendu. Utiliser `jarImages.markup(name, format, view)`
 avec le nom sans extension, le format et la vue (rayon, fiche ou vedette).
 Pour l’ouverture, attendre `jarImages.upgrade(img)` avant le dessin sur canvas.
