@@ -60,13 +60,15 @@ de l’application par format, du plus grand coffret complet au plus petit.
 tarif du coffret aux pots regroupés et le tarif unitaire au reste. Préserver
 les compositions manuelles. Le tarif du lot reste accessible sans emballage.
 
-Le carton est une option non cochée par défaut pour chaque coffret. Seule
+Le carton est une option gratuite, non cochée par défaut pour chaque coffret. Seule
 cette option dépend du stock global d’emballages compatibles. Indiquer le
 choix dans le panier, le récapitulatif et la préparation. Si l’emballage choisi
 devient indisponible avant validation, proposer de poursuivre sans lui après
 accord du client. Ne rien réserver partiellement ni retirer l’option en silence.
 
-**Recette.** Avec trois pots identiques en coffret manuel et un à l’unité,
+**Recette.** À composition identique, cocher ou décocher le carton laisse le
+total inchangé dans le panier, le récapitulatif et l’application.
+Avec trois pots identiques en coffret manuel et un à l’unité,
 réserver quatre pots, même sans carton disponible. Avec des cartons en stock
 et sans sélection, ne débiter aucun carton. Avec sélection, réserver aussi
 les emballages requis par le format. Deux demandes pour le dernier carton ne
