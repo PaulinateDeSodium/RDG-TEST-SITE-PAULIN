@@ -80,6 +80,11 @@ Le contrôle GitHub Actions `preview` couvre seulement les vérifications progra
 
 ## 11. Cohérence graphique et expérience utilisateur
 
+La cohérence de l’ensemble du site est un critère obligatoire de validation.
+Suivre le [guide visuel](direction-artistique.md) sur tous les écrans, y compris
+les états d’attente, de confirmation et d’erreur. Corriger les écarts avant de
+valider une maquette ou une évolution.
+
 Construire progressivement une bibliothèque de composants réutilisables.
 Centraliser couleurs, typographies, espacements, boutons, formulaires, icônes et
 animations. Harmoniser les états de chargement, erreur, succès et focus. Vérifier

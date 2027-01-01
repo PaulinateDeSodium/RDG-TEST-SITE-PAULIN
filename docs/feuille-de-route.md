@@ -6,12 +6,16 @@ La [charte](charte.md) s’applique à chaque phase.
 
 ## Point de reprise
 
-**07 en cours — identité visuelle et direction artistique.** Les phases 00 à 06
-sont validées. Examiner le logo, les étiquettes, les illustrations et les droits
-d’utilisation. Proposer couleurs, typographies, traitement des images et mouvement
-en tenant compte du [plan du site](arborescence.md) et du [budget](architecture.md).
-Prévoir le panier flottant dès les premières maquettes. Soumettre la direction
-artistique avant la phase 08.
+**08 en cours — maquettes sur mobile et ordinateur.** La direction artistique
+de la phase 07 est validée. Appliquer le [guide visuel](direction-artistique.md)
+à chaque écran du [parcours](arborescence.md). Comparer deux accueils sur des
+scénarios identiques, avec le panier flottant dès le premier ajout. Présenter
+l’ouverture, le rebond du pot et la transformation de l’alvéole en logo.
+Revoir les détails avec les exploitants avant de retenir une maquette.
+
+Les droits de diffusion des ressources restent à justifier avant leur publication.
+Réserver les études qui les utilisent à une consultation privée. Garder les
+envois simulés et les données de démonstration fictives.
 
 Le catalogue détaillé sera fourni plus tard.
 Les [points juridiques ouverts](conformite.md) bloquent toujours la validation
@@ -108,3 +112,7 @@ et les formats, puis les ajouter, les modifier ou les retirer facilement sans co
 - 06 — [Arborescence et parcours](arborescence.md) validés dans la conversation.
   Coffrets dans « Nos produits », récit familial immersif, rubrique pédagogique
   « Autour du miel » et panier flottant dès le premier ajout sur tout le site public.
+- 07 — [Direction artistique](direction-artistique.md) validée explicitement
+  dans la conversation. La cohérence graphique et interactive est obligatoire
+  sur toutes les pages. Les détails d’exécution restent à affiner. Les droits
+  de diffusion restent à vérifier séparément.
