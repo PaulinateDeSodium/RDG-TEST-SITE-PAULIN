@@ -7,13 +7,21 @@ La [charte](charte.md) s’applique à chaque phase.
 ## Point de reprise
 
 **08 en cours — maquettes sur mobile et ordinateur.** La direction artistique
-de la phase 07 est validée. Appliquer le [guide visuel](direction-artistique.md)
-à chaque écran du [parcours](arborescence.md). Comparer deux accueils sur des
-scénarios identiques, avec le panier flottant dès le premier ajout. Présenter
-l’ouverture, le rebond du pot et la transformation de l’alvéole en logo.
-Reprendre les 36 visuels validés sans redessiner les étiquettes. Préserver
-les proportions et l’échelle relative des formats dans toutes les vues.
-Revoir les détails avec les exploitants avant de retenir une maquette.
+de la phase 07 est validée. L’accueil A est préféré à B.
+Cette préférence laisse le choix de la maquette ouvert. Appliquer le
+[guide visuel](direction-artistique.md) à chaque écran du
+[parcours](arborescence.md).
+
+La nouvelle étude privée suit le miel de l’alvéole au pot de 500 g, puis dévoile
+l’étagère de fleurs d’été. Chaque variété présente les quatre formats dans
+le même ordre, du 40 g au 1 kg. Préserver les 36 visuels validés, leurs
+étiquettes et l’échelle relative des formats. Le panier flottant apparaît
+dès le premier ajout.
+
+Présenter le défilement dans les deux sens, le vol de l’abeille, l’ajout
+d’un pot de 40 g, son rebond et la naissance du logo pendant l’envoi simulé.
+Comparer ces parcours avec les animations réduites. Revoir les détails avec
+les exploitants avant de retenir une maquette.
 
 Les droits de diffusion des ressources restent à justifier avant leur publication.
 Réserver les études qui les utilisent à une consultation privée. Garder les
