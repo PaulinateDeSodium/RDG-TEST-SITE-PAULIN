@@ -7,6 +7,8 @@ isolé avec des données fictives et des services simulés.
 
 ## 3.1 · Demande de commande
 
+Le [panier flottant](arborescence.md#panier-flottant) permet de finaliser
+une demande depuis toute page publique dès le premier ajout.
 Particuliers et professionnels composent leur panier, ajustent les quantités,
 vérifient le total et choisissent « Envoyer ma demande de commande ». La demande
 est sans engagement de paiement. Prénom, nom, téléphone, e-mail et commune sont
