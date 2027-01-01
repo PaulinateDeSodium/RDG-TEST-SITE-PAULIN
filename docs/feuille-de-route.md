@@ -9,13 +9,13 @@ La [charte](charte.md) s’applique à chaque phase.
 **01 en cours — comprendre l’activité.** La phase 00 est validée. Les phases 02 à
 22 attendent leur tour. Aucune mise en production autorisée.
 
-- Acquis : deux entreprises individuelles, clientèle gérée ensemble, facturation
-  séparée. Voir les [points juridiques ouverts](conformite.md).
-- Information attendue : activités actuelles, offres envisagées, histoire, rôles
-  et particularités de la démarche. Commencer par une demande client typique.
-- Action suivante : synthétiser les réponses, distinguer les faits des hypothèses,
-  demander les seules précisions manquantes puis soumettre la fiche 01 à validation.
-- Après accord : ouvrir la phase 02 avec une proposition de publics et de priorités.
+Les informations sur l’activité ont été reçues et les valeurs confirmées.
+La fiche 01 attend encore une validation d’ensemble. Le catalogue sera fourni
+plus tard et ne bloque pas cette validation. Les [points juridiques ouverts](conformite.md)
+restent à traiter.
+
+Après accord explicite sur la fiche 01, ouvrir la phase 02 avec une proposition
+de publics et de priorités.
 
 ## Déroulement et résultat attendu
 
