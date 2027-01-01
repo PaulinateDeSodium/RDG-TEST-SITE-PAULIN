@@ -23,6 +23,11 @@ arrière, le vol de l’abeille et l’arrivée sur la première étagère. Pré
 les 36 visuels validés, leurs étiquettes et l’échelle relative des quatre
 formats, du 40 g au 1 kg.
 
+Conserver le jaune comme accent des actions. Faire évaluer le fond en lavis,
+les boutons inspirés des angles du logo et le mouvement de la fleur sous
+l’abeille. Vérifier la fluidité de la coupe et du recul sur les deux formats,
+y compris en cas de retour immédiat. Ces propositions restent à valider.
+
 Comparer le survol, le toucher et le clavier, puis les transitions entre
 les pages, les titres et les états du panier. À la fin de la demande simulée,
 comparer la transformation du logo à la vidéo fournie, y compris le déplacement
