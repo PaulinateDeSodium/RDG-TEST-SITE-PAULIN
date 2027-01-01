@@ -6,14 +6,12 @@ La [charte](charte.md) s’applique à chaque phase.
 
 ## Point de reprise
 
-**05 en cours — architecture et budget.** Les phases 00 à 04 sont validées.
-Partir du [cahier des charges](cahier-des-charges.md) et de
-[l’étude des échanges](echanges.md). Confirmer l’offre OVHcloud existante.
-Comparer hébergement, gestion des contenus, commandes et envois de courriels.
-Chiffrer les coûts supplémentaires, quotas et renouvellements. Prévoir
-l’isolation des essais, les sauvegardes et une solution de repli.
-Présenter les choix avant la phase 06. Aucune dépense ni intervention
-sur les services existants sans autorisation.
+**06 en cours — arborescence.** Les phases 00 à 05 sont validées.
+Soumettre le [plan du site et les parcours](arborescence.md) pour validation
+avant la phase 07. Vérifier la commande sur mobile, la distinction entre
+boutiques et remise locale, et la gestion autonome par les deux exploitants.
+Respecter le [cahier des charges](cahier-des-charges.md), les
+[échanges](echanges.md) et le [budget](architecture.md).
 
 Le catalogue détaillé sera fourni plus tard.
 Les [points juridiques ouverts](conformite.md) bloquent toujours la validation
@@ -104,3 +102,6 @@ et les formats, puis les ajouter, les modifier ou les retirer facilement sans co
   Regroupement automatique, carton facultatif gratuit et disponibilité globale
   retenus. Les lieux restent informatifs. La compatibilité et le rapprochement
   des inventaires restent à vérifier en environnement isolé avant activation.
+- 05 — [Architecture et budget](architecture.md) validés dans la conversation.
+  Objectif de 0 € supplémentaire. Vérifier les quotas, la restauration et
+  les coûts réels avant lancement. Aucune dépense autorisée par cet accord.
