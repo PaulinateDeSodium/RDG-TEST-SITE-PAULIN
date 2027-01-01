@@ -37,8 +37,8 @@ Soumettre tout changement graphique majeur à un nouvel accord explicite.
 
 ## Mouvements à comparer en phase 08
 
-1. **Accueil à l’étude.** Dès l’arrivée, le défilement pilote la scène en
-   plein écran. La lame désopercule les alvéoles. Un filet de miel remplit
+1. **Accueil à l’étude.** Au repos, les alvéoles seules remplissent l’écran.
+   La lame entre au premier défilement. Un filet de miel remplit
    le pot de fleurs d’été de 500 g. La vue s’élargit et ce même pot se pose
    sur la première étagère. Le geste est réversible. Prévoir un bouton pour
    passer la scène et un accès direct si les animations sont réduites ou si
@@ -46,11 +46,21 @@ Soumettre tout changement graphique majeur à un nouvel accord explicite.
 2. **Étagères et ajout.** Présenter une variété par étagère, dans l’ordre
    40 g, 250 g, 500 g et 1 kg. Le petit pot garde son étiquette avec le logo
    seul. Indiquer son poids sous le dessin. Toucher le pot ou le signe plus
-   ajoute ce format. Seul le pot choisi rebondit une fois, les autres
-   restent en place. Actualiser la quantité et le panier.
-3. **Naissance du logo.** Pendant l’envoi simulé de la demande de commande,
-   l’alvéole devient le logo d’origine. Annoncer l’attente au lecteur d’écran,
-   empêcher le double envoi et garder le logo fixe jusqu’à la réponse, sans délai ajouté.
+   ajoute ce format. Au survol du verre à la souris ou au toucher bref,
+   soulever légèrement ce pot puis le reposer. Garder les autres immobiles.
+   Synchroniser l’ombre de contact. Éviter la seconde impulsion au clic et
+   distinguer un balayage d’un toucher. Actualiser le nombre et le panier
+   dès l’ajout. Prévoir un retour équivalent au clavier.
+3. **Naissance du logo.** Reprendre la séquence fournie pour l’envoi simulé.
+   L’abeille rejoint l’alvéole sombre et repart. Le rayon se dissout autour
+   de cette cellule. Celle-ci remonte, se vide, glisse à gauche et prend la
+   teinte du logo. Les traits intérieurs apparaissent avant les bandes, puis
+   le nom se dévoile sur deux lignes. Vérifier le raccord et le tracé final
+   avec la référence et le logo original. Donner le résultat dès réception,
+   permettre de passer le film et conserver le récapitulatif. En cas d’échec,
+   interrompre le film et garder le panier. Empêcher le double envoi.
+   Annoncer l’attente et le résultat au lecteur d’écran. Si la réponse
+   tarde, laisser le logo immobile avec le statut de la demande.
 4. **Autour du miel.** Montrer la désoperculation, l’extraction, la filtration
    et la mise en pot. Dans la cuve fixe, suivre le miel du cadre à la paroi
    puis jusqu’au fond. Chaque étape reste consultable en image fixe avec son texte.
@@ -59,6 +69,11 @@ L’abeille reprise des étiquettes s’envole depuis les fleurs du décor et
 revient s’y poser. Les ailes battent et le pointillé suit le vol avant de
 s’effacer. Garder les titres, les pots et les commandes dégagés. Éviter
 les boucles permanentes et laisser l’abeille au repos en mouvement réduit.
+
+Les entrées de titres, les changements de format, la navigation et les volets
+du panier partagent un rythme discret. Laisser un nouveau geste interrompre
+la transition. Afficher l’attente uniquement quand le contenu tarde à arriver.
+Conserver les mêmes informations et commandes en mode sans mouvement.
 
 ## Recette sur mobile et ordinateur
 

@@ -12,16 +12,22 @@ Cette préférence laisse le choix de la maquette ouvert. Appliquer le
 [guide visuel](direction-artistique.md) à chaque écran du
 [parcours](arborescence.md).
 
-La nouvelle étude privée suit le miel de l’alvéole au pot de 500 g, puis dévoile
-l’étagère de fleurs d’été. Chaque variété présente les quatre formats dans
-le même ordre, du 40 g au 1 kg. Préserver les 36 visuels validés, leurs
-étiquettes et l’échelle relative des formats. Le panier flottant apparaît
-dès le premier ajout.
+**Maintenir la phase 08 ouverte.** Corriger, tester et présenter les maquettes
+jusqu’à validation explicite du rendu d’ensemble et des interactions sur
+mobile et ordinateur. Cette validation conditionne le passage à la phase 09.
+Un essai technique réussi ne clôt pas la phase.
 
-Présenter le défilement dans les deux sens, le vol de l’abeille, l’ajout
-d’un pot de 40 g, son rebond et la naissance du logo pendant l’envoi simulé.
-Comparer ces parcours avec les animations réduites. Revoir les détails avec
-les exploitants avant de retenir une maquette.
+Présenter dans l’étude privée les alvéoles seules, l’entrée de la lame au
+défilement et le trajet du miel jusqu’au pot de 500 g. Vérifier le retour
+arrière, le vol de l’abeille et l’arrivée sur la première étagère. Préserver
+les 36 visuels validés, leurs étiquettes et l’échelle relative des quatre
+formats, du 40 g au 1 kg.
+
+Comparer le survol, le toucher et le clavier, puis les transitions entre
+les pages, les titres et les états du panier. À la fin de la demande simulée,
+comparer la transformation du logo à la vidéo fournie, y compris le déplacement
+de l’alvéole et l’ordre des tracés. Refaire le parcours avec la réduction des
+animations et en cas d’échec. Consigner les écarts avant toute validation.
 
 Les droits de diffusion des ressources restent à justifier avant leur publication.
 Réserver les études qui les utilisent à une consultation privée. Garder les
