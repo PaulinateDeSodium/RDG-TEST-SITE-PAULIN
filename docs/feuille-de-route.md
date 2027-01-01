@@ -17,6 +17,12 @@ jusqu’à validation explicite du rendu d’ensemble et des interactions sur
 mobile et ordinateur. Cette validation conditionne le passage à la phase 09.
 Un essai technique réussi ne clôt pas la phase.
 
+**08.1 — Chargement des pots.** La maquette privée utilise un aperçu par
+référence et format puis affiche le fichier détaillé après décodage. Contrôle
+sous Chromium en 390 et 1280 px avec les fichiers détaillés bloqués, 36 visuels
+sur 36 présents. Refaire le contrôle sur appareils physiques avant validation.
+Le [mode de construction](../README.md) conserve les médias hors du dépôt.
+
 Présenter dans l’étude privée les alvéoles seules, l’entrée de la lame au
 défilement et le trajet du miel jusqu’au pot de 500 g. Vérifier le retour
 arrière, le vol de l’abeille et l’arrivée sur la première étagère. Préserver
