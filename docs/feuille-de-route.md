@@ -6,12 +6,13 @@ La [charte](charte.md) s’applique à chaque phase.
 
 ## Point de reprise
 
-**02 en cours — objectifs et publics.** Les phases 00 et 01 sont validées.
-Classer les publics par priorité. Pour chacun, préciser le besoin, l’objectif
-du site, l’action attendue et un critère de réussite observable. Présenter cette
-proposition pour validation avant d’ouvrir la phase 03.
+**03 en cours — cahier des charges.** Les phases 00 à 02 sont validées.
+Partir des [objectifs et publics](objectifs.md). Préciser le parcours de demande,
+les coordonnées nécessaires, la remise locale et le traitement des réservations
+sans réponse. Décrire les rôles, la gestion du catalogue, les priorités, les
+exclusions et les scénarios de recette avant de soumettre la phase à validation.
 
-Le catalogue détaillé sera fourni plus tard et ne bloque pas la phase 02.
+Le catalogue détaillé sera fourni plus tard.
 Les [points juridiques ouverts](conformite.md) bloquent toujours la validation
 finale. Aucune mise en production autorisée.
 
@@ -90,3 +91,6 @@ et les formats, puis les ajouter, les modifier ou les retirer facilement sans co
   La validation juridique finale reste ouverte.
 - 01 — La fiche métier, les valeurs et le ton éditorial sobre et concret ont été
   explicitement validés dans la conversation.
+- 02 — [Objectifs et publics](objectifs.md) validés dans la conversation.
+  Le client envoie une demande sans engagement de paiement. Le stock est
+  réservé dès son enregistrement, avant intervention des exploitants.
