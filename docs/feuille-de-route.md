@@ -11,6 +11,8 @@ de la phase 07 est validée. Appliquer le [guide visuel](direction-artistique.md
 à chaque écran du [parcours](arborescence.md). Comparer deux accueils sur des
 scénarios identiques, avec le panier flottant dès le premier ajout. Présenter
 l’ouverture, le rebond du pot et la transformation de l’alvéole en logo.
+Reprendre les 36 visuels validés sans redessiner les étiquettes. Préserver
+les proportions et l’échelle relative des formats dans toutes les vues.
 Revoir les détails avec les exploitants avant de retenir une maquette.
 
 Les droits de diffusion des ressources restent à justifier avant leur publication.

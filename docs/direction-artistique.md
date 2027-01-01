@@ -20,8 +20,15 @@ Soumettre tout changement graphique majeur à un nouvel accord explicite.
 - Partir des illustrations fournies. Écarter les images génériques produites par IA,
   y compris les paysages. Garder le trait à l’encre et les hachures pour les gestes
   de la miellerie. Faire vérifier les gestes représentés par les apiculteurs.
-- Sur fond clair, respecter les silhouettes, proportions et étiquettes des pots.
-  Répéter le nom, la variante et le poids en texte sélectionnable près du dessin.
+- Tous les pots ont été validés à taille réelle avec leur étiquette. Sur fond
+  clair, utiliser en entier le fichier fourni pour chaque variété et chaque
+  format. Respecter les écarts de taille entre formats. Animer le pot et son
+  étiquette d’un seul bloc. Conserver les proportions du pot ainsi que la taille
+  et la position de l’étiquette sur le pot. Ne jamais retoucher ni réinterpréter
+  l’étiquette. Si nécessaire, seul le style graphique du verre peut évoluer,
+  sans modifier les dimensions du pot. Conserver les originaux intacts.
+  Répéter le nom, la variante et le poids en texte
+  sélectionnable près du dessin.
 - Réserver une galerie aux photos. Dans « Notre histoire », laisser le visiteur
   lancer le film long avec un cadrage adapté à l’orientation de l’écran.
 - L’accord esthétique ne vaut pas autorisation de diffusion. Vérifier les droits
@@ -44,6 +51,15 @@ Soumettre tout changement graphique majeur à un nouvel accord explicite.
 
 ## Recette sur mobile et ordinateur
 
+- Pour chaque variété et chaque format, comparer le visuel affiché au fichier
+  validé. Vérifier le cadrage complet, le texte, les couleurs et les motifs de
+  l’étiquette. Contrôler la concordance avec le nom, la variante et le poids.
+- Sur une même étagère, comparer les hauteurs et les largeurs des pots à une
+  échelle commune. Refaire le contrôle après redimensionnement et au zoom.
+- Arrêter l’ouverture et le rebond à plusieurs instants. Superposer le fichier
+  validé au pot affiché en alignant leurs contours à la même échelle. Les bords
+  et les motifs de l’étiquette doivent coïncider à chaque instant. Vérifier le
+  retour du pot à sa place après le rebond et la même fidélité en mode fixe.
 - Comparer les maquettes en rejouant les mêmes parcours au clavier, au zoom
   et en connexion lente. Vérifier le focus visible et la lecture sans chevauchement.
   Avec la réduction des animations, vérifier que les retours restent lisibles et fixes.
