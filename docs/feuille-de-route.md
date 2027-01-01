@@ -6,16 +6,14 @@ La [charte](charte.md) s’applique à chaque phase.
 
 ## Point de reprise
 
-**04 en cours — application et Supabase.** Les phases 00 à 03 sont validées.
-Comparer en lecture seule le [cahier des charges](cahier-des-charges.md) aux
-sources autorisées de l’application et aux métadonnées des environnements de test.
-Cartographier les accès, données de référence, échanges, conflits et écarts.
-Distinguer ce qui est observé de ce qui reste à tester. Aucun accès à la production.
-Ne publier ni données privées ni détails internes des environnements.
-Soumettre [l’étude des échanges](echanges.md) avant la phase 05.
-Les précisions de phase 04 remplacent la condition de carton obligatoire du
-volet 3.3. Regroupement automatique, emballage facultatif et disponibilité
-globale sont consignés dans les volets 3.1 et 3.3.
+**05 en cours — architecture et budget.** Les phases 00 à 04 sont validées.
+Partir du [cahier des charges](cahier-des-charges.md) et de
+[l’étude des échanges](echanges.md). Confirmer l’offre OVHcloud existante.
+Comparer hébergement, gestion des contenus, commandes et envois de courriels.
+Chiffrer les coûts supplémentaires, quotas et renouvellements. Prévoir
+l’isolation des essais, les sauvegardes et une solution de repli.
+Présenter les choix avant la phase 06. Aucune dépense ni intervention
+sur les services existants sans autorisation.
 
 Le catalogue détaillé sera fourni plus tard.
 Les [points juridiques ouverts](conformite.md) bloquent toujours la validation
@@ -102,3 +100,7 @@ et les formats, puis les ajouter, les modifier ou les retirer facilement sans co
 - 03 — [Cahier des charges fonctionnel](cahier-des-charges.md) validé explicitement
   dans la conversation, volets 3.1 à 3.6. L’alerte de retour en stock reste
   conditionnelle. La répartition entre application et administration reste à étudier.
+- 04 — [Étude des échanges](echanges.md) validée explicitement dans la conversation.
+  Regroupement automatique, carton facultatif gratuit et disponibilité globale
+  retenus. Les lieux restent informatifs. La compatibilité et le rapprochement
+  des inventaires restent à vérifier en environnement isolé avant activation.

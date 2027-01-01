@@ -1,4 +1,4 @@
-# Phase 04 — échanges à valider
+# Phase 04 — étude des échanges validée
 
 Étude en lecture seule du code iOS, des règles métier et des métadonnées
 accessibles hors production. Les environnements de test consultés ne permettent
@@ -14,7 +14,7 @@ pour choisir un lieu de prélèvement. La demande web doit rester sans attributi
 La gestion des versions et des doublons existe côté application. Sa couverture
 des demandes web et la réception des deux notifications restent à démontrer.
 
-## Répartition proposée
+## Répartition retenue
 
 | Domaine | Référence et sens des échanges | Accès et conflits |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ Le visiteur ne reçoit ni accès aux dossiers ni droit direct de modification de
 stocks. Séparer les coordonnées de contact des données publiques et des alertes
 facultatives. Vérifier les droits et la conservation selon le [guide](conformite.md).
 
-## Réservation globale proposée
+## Réservation globale retenue
 
 Conserver le comptage physique par lieu et le reste à répartir. Calculer le
 disponible global en retirant les réservations actives du physique, une seule
