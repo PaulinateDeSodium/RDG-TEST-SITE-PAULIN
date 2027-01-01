@@ -4,7 +4,6 @@ Ces règles couvrent tout le dépôt. Chaque agent doit les lire avant de commen
 Lire la [feuille de route](docs/feuille-de-route.md) à chaque reprise. Revenir à la
 phase active après tout détour. Tenir à jour le point de reprise et les validations.
 
-
 Lire et appliquer la [charte des 13 règles](docs/charte.md) avant toute tâche.
 Transmettre cette consigne à chaque agent délégué. Avant fusion, vérifier les
 contributions ensemble et renseigner le modèle de pull request, y compris pour
@@ -18,8 +17,18 @@ les demandes créées en ligne de commande. Signaler les limites et accords manq
   En cas de destination différente, arrêter l’envoi.
 - Ne jamais modifier le dépôt officiel, son déploiement, son domaine ou ses données.
   Utiliser des données fictives et des ressources autorisées à la publication.
-- Si plusieurs agents interviennent, attribuer à chacun des fichiers distincts.
-  Une seule personne ou un seul agent relit, intègre, teste et publie le résultat.
+
+## Déléguer et intégrer
+
+- Le pilote confie chaque nouvelle tâche distincte à un nouvel agent dédié.
+  Il lui transmet uniquement le contexte nécessaire et attribue des fichiers
+  distincts aux agents qui travaillent en parallèle.
+- Chaque agent travaille séparément, rend compte au pilote de ses résultats,
+  tests et limites, puis apporte les corrections demandées par le pilote.
+- Le pilote centralise, réorganise, contrôle et teste les contributions. Lui seul
+  les intègre, publie l’aperçu et présente la synthèse au demandeur.
+- Le pilote et les agents respectent en permanence la charte et la feuille de
+  route. Aucun n’accède à la production.
 
 ## Respecter les obligations légales
 
