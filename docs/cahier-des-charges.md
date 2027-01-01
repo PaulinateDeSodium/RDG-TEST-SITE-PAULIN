@@ -14,7 +14,10 @@ requis, le commentaire est libre et facultatif. Aucune adresse complète ni choi
 de retrait ou de livraison à cette étape. Les exploitants conviennent ensuite
 avec le client de la remise locale et du paiement. Aucune expédition ni paiement en ligne.
 
-Dès l’enregistrement, réserver les quantités disponibles dans le stock partagé.
+Dès l’enregistrement, déduire les réservations du disponible global de chaque
+référence et format. Les lieux sont informatifs. Ne débiter aucun lieu à la
+prise de commande. Chaque exploitant peut préparer la commande même avec un
+stock local nul. La prise en charge ne déduit rien de plus.
 Créer une seule commande « Web » initialement non attribuée dans l’application.
 Les deux exploitants peuvent reprendre le traitement à tout moment avec les
 statuts habituels. Alerter les deux téléphones et envoyer un récapitulatif à
@@ -51,10 +54,24 @@ Il peut répéter un produit et mélanger miels et préparations. Aucun assortim
 imposé ni message cadeau. Le prix évolue selon les mêmes règles que dans
 l’application et Supabase. Vérifier la parité sur des compositions identiques.
 
-**Recette.** Trois pots identiques en coffret et un à l’unité mobilisent quatre
-pots du même stock et une boîte du bon format. Si un élément manque, bloquer
-l’envoi sans réservation partielle. À l’annulation, rendre les quatre pots et la
-boîte disponibles. Une boîte épuisée bloque uniquement les coffrets qui en dépendent.
+Pour les pots choisis à l’unité, appliquer automatiquement les regroupements
+de l’application par format, du plus grand coffret complet au plus petit.
+À taille égale, privilégier le prix le plus bas puis l’identifiant. Appliquer le
+tarif du coffret aux pots regroupés et le tarif unitaire au reste. Préserver
+les compositions manuelles. Le tarif du lot reste accessible sans emballage.
+
+Le carton est une option non cochée par défaut pour chaque coffret. Seule
+cette option dépend du stock global d’emballages compatibles. Indiquer le
+choix dans le panier, le récapitulatif et la préparation. Si l’emballage choisi
+devient indisponible avant validation, proposer de poursuivre sans lui après
+accord du client. Ne rien réserver partiellement ni retirer l’option en silence.
+
+**Recette.** Avec trois pots identiques en coffret manuel et un à l’unité,
+réserver quatre pots, même sans carton disponible. Avec des cartons en stock
+et sans sélection, ne débiter aucun carton. Avec sélection, réserver aussi
+les emballages requis par le format. Deux demandes pour le dernier carton ne
+peuvent pas l’obtenir toutes les deux. L’annulation restitue exactement les
+pots et emballages réservés. Un réassort ne modifie aucune demande existante.
 
 ## 3.4 · Relation client
 
