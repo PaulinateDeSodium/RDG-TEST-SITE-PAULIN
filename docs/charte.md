@@ -85,6 +85,11 @@ Centraliser couleurs, typographies, espacements, boutons, formulaires, icônes e
 animations. Harmoniser les états de chargement, erreur, succès et focus. Vérifier
 les composants dans leurs différents états avant de les généraliser.
 
+Adopter un ton sobre et concret. Écrire des phrases courtes et aérer les
+paragraphes. Faire sentir les valeurs à travers des gestes et des pratiques
+vérifiables. Écarter les longs blocs de texte, les slogans génériques d’IA,
+les icônes censées résumer les valeurs et toute allégation sans preuve.
+
 ## 12. Autonomie et décisions réservées
 
 Dans le dépôt de test, réaliser en autonomie les corrections, optimisations, tests,
