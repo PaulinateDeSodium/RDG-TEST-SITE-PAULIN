@@ -6,16 +6,14 @@ La [charte](charte.md) s’applique à chaque phase.
 
 ## Point de reprise
 
-**01 en cours — comprendre l’activité.** La phase 00 est validée. Les phases 02 à
-22 attendent leur tour. Aucune mise en production autorisée.
+**02 en cours — objectifs et publics.** Les phases 00 et 01 sont validées.
+Classer les publics par priorité. Pour chacun, préciser le besoin, l’objectif
+du site, l’action attendue et un critère de réussite observable. Présenter cette
+proposition pour validation avant d’ouvrir la phase 03.
 
-Les informations sur l’activité ont été reçues et les valeurs confirmées.
-La fiche 01 attend encore une validation d’ensemble. Le catalogue sera fourni
-plus tard et ne bloque pas cette validation. Les [points juridiques ouverts](conformite.md)
-restent à traiter.
-
-Après accord explicite sur la fiche 01, ouvrir la phase 02 avec une proposition
-de publics et de priorités.
+Le catalogue détaillé sera fourni plus tard et ne bloque pas la phase 02.
+Les [points juridiques ouverts](conformite.md) bloquent toujours la validation
+finale. Aucune mise en production autorisée.
 
 ## Déroulement et résultat attendu
 
@@ -45,6 +43,27 @@ de publics et de priorités.
 | 21 · Transmission | Guide simple et démonstration de modification, prévisualisation, publication et restauration |
 | 22 · Maintenance | Responsabilités, sauvegardes, mises à jour et suivi des évolutions organisés |
 
+## Autonomie des deux exploitants sur le catalogue
+
+Chaque exploitant doit pouvoir définir librement les catégories, les références
+et les formats, puis les ajouter, les modifier ou les retirer facilement sans code.
+
+- **03 · Cahier des charges** — Décrire ces actions et distinguer l’archivage
+  réversible de la suppression définitive. Réserver la suppression aux fiches
+  inutilisées, après vérification des liens et confirmation. Préserver l’historique.
+- **04 · Application et Supabase** — Déterminer les droits, la source de référence
+  et le sens des échanges pour chaque action, y compris la restauration.
+- **14 · Synchronisation** — Vérifier en environnement isolé que les changements
+  se propagent comme prévu entre le site, l’application et Supabase, sans doublon
+  ni perte d’historique, même après une interruption.
+- **15 · Administration** — Permettre à chacun de gérer le catalogue sans code,
+  de voir l’effet d’un retrait et de restaurer une fiche archivée.
+- **18 · Recette** — Chaque exploitant crée une catégorie fictive, y ajoute une
+  référence et un format de son choix, puis les modifie, les archive et les restaure.
+  Vérifier que la suppression d’une fiche utilisée est refusée, que l’historique
+  reste intact et qu’une fiche inutilisée peut être supprimée après confirmation.
+- **21 · Transmission** — Documenter et faire rejouer ce scénario sans assistance.
+
 ## Conduite de chaque phase
 
 1. Relire le point de reprise et les décisions dans la conversation. Décomposer la
@@ -69,3 +88,5 @@ de publics et de priorités.
 - 00 — Fondations validées dans la conversation. [Protection de main](https://github.com/PaulinateDeSodium/RDG-TEST-SITE-PAULIN/pull/2)
   et [charte approuvée](https://github.com/PaulinateDeSodium/RDG-TEST-SITE-PAULIN/pull/4).
   La validation juridique finale reste ouverte.
+- 01 — La fiche métier, les valeurs et le ton éditorial sobre et concret ont été
+  explicitement validés dans la conversation.
