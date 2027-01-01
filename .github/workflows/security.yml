@@ -13,3 +13,4 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 tests/test_security.py
+      - run: node --test tests/pots.test.cjs

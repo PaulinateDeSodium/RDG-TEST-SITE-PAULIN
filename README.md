@@ -56,3 +56,23 @@ Utiliser des chemins relatifs pour que les ressources fonctionnent sous
 Après publication, vérifier le déploiement dans l’onglet Actions, puis ouvrir l’aperçu.
 Pour annuler une modification publiée, identifier le commit avec `git log --oneline`,
 créer un correctif avec `git revert <identifiant>`, le tester puis le publier.
+
+### Visuels de la maquette privée 08.1
+
+Le dépôt contient le chargeur et ses tests. La page publique reste inchangée.
+Depuis la racine, le générateur privé importe `build` de `tools.prepare_pots`
+(Python 3.9+, ImageMagick 7 avec WebP). Passer à `build` le chemin **hors Git**
+du répertoire `illustrations/legers` servi par la maquette. Chaque sous-dossier
+216, 360, 648 et 864 doit contenir les 36 fichiers `référence-format.webp`
+énumérés dans le module. Conserver les proportions 18:25 et la transparence.
+
+Insérer le code retourné uniquement dans le script privé, après création de
+`document.body` et avant le premier rendu. Utiliser `jarImages.markup(name, format, view)`
+avec le nom sans extension, le format et la vue (rayon, fiche ou vedette).
+Pour l’ouverture, attendre `jarImages.upgrade(img)` avant le dessin sur canvas.
+Les aperçus 90 × 125 restent visibles en cas d’échec des versions détaillées.
+Ne jamais versionner le script généré, qui contient ces aperçus.
+
+Exécuter `node --test tests/pots.test.cjs` (Node 20+) et `python3 tests/test_security.py`.
+Pour revenir en arrière, restaurer ensemble la version précédente du générateur
+privé et celle du chargeur puis reconstruire la maquette.
