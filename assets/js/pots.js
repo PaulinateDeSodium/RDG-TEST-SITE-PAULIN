@@ -2,7 +2,7 @@
 // Chaque élément garde le bon visuel pendant le transfert du fichier détaillé.
 function createJarRenderer(previews) {
   const selector = 'img[data-jar]';
-  const widths = [216, 360, 648, 864];
+  const widths = [144, 216, 288, 360, 480, 648, 864];
   const pending = new Map();
   const best = new Map();
 
@@ -38,6 +38,7 @@ function createJarRenderer(previews) {
     const { jar: name, role } = img.dataset;
     const opening = role === 'vedette' && document.querySelector('#piste.en-cours');
     const target = opening ? 864 : img.clientWidth * window.devicePixelRatio;
+    if (!target) return;
     const width = widths.find(w => w >= target) || 864;
     const priority = opening || role === 'fiche' ? 'high' : 'auto';
     function show(image) {
@@ -58,17 +59,32 @@ function createJarRenderer(previews) {
     }
   }
 
+  // Suivre uniquement les pots proches, sans mesurer le catalogue à chaque défilement.
+  const sizes = new ResizeObserver(entries => {
+    for (const {target} of entries) {
+      if (target.isConnected) upgrade(target);
+    }
+  });
+
+  function watch(img) {
+    sizes.observe(img);
+    upgrade(img);
+  }
+
   const observer = new IntersectionObserver(entries => {
     for (const {target, isIntersecting} of entries) {
-      if (isIntersecting && target.isConnected) upgrade(target);
+      if (isIntersecting && target.isConnected) watch(target);
+      else sizes.unobserve(target);
     }
   }, {rootMargin: '150px 0px'});
 
   function visit(node, added) {
     if (node.nodeType !== 1) return;
     function handle(img) {
-      if (!added) observer.unobserve(img);
-      else if (img.dataset.role === 'fiche') upgrade(img);
+      if (!added) {
+        observer.unobserve(img);
+        sizes.unobserve(img);
+      } else if (img.dataset.role === 'fiche') watch(img);
       else observer.observe(img);
     }
     if (node.matches(selector)) handle(node);
