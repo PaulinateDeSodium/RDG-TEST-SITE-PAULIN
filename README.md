@@ -25,6 +25,19 @@ Le HTML de `index.html` charge les styles de `assets/css/preview.css`.
 Exécuter `python3 tests/test_security.py` depuis la racine avant chaque envoi.
 Voir le [guide de sécurité](docs/securite.md) pour le périmètre et les limites.
 
+## Garder les médias hors de GitHub
+
+Conserver photos, vidéos et archives hors du dossier publié, y compris les versions
+optimisées. Les dessins SVG en tracés seuls peuvent être suivis. Après clonage,
+si aucun autre hook n’est installé, activer le contrôle local avant commit avec
+`git config --local core.hooksPath .githooks`.
+
+Après ajout des fichiers, lancer `python3 tests/test_security.py MediaGuard`.
+Le contrôle examine les extensions, les signatures courantes et les données
+intégrées dans les fichiers de l’index. Il ne couvre ni l’historique, ni tous
+les encodages. GitHub Actions le rejoue après envoi, donc la vérification
+locale est indispensable avant de partager une branche.
+
 ## Contribuer et publier
 
 La [charte de développement](docs/charte.md) rassemble les 13 règles du projet.
